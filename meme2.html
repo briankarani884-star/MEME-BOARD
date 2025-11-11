@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Meme Board — Post • Generate • React</title>
+
+ <link rel="stylesheet" href="meme2.css">
+</head>
+<body>
+
+<header>
+  <h1>Meme Board</h1>
+  <p class="small">Post, generate, view and react to memes — likes and posts are stored on this device.</p>
+</header>
+
+<div class="app">
+  <!-- LEFT: controls / create -->
+  <aside class="card">
+    <h3>Create or Generate</h3>
+
+    <label for="author">Your name</label>
+    <input id="author" type="text" placeholder="e.g. Brian, Royford" />
+
+    <label for="category">Category</label>
+    <select id="category">
+      <option value="funny">Funny</option>
+      <option value="school">School</option>
+      <option value="animals">Animals</option>
+      <option value="sports">Sports</option>
+      <option value="wholesome">Wholesome</option>
+      <option value="political">Political</option>
+    </select>
+
+    <label for="imageFile">Choose Meme Image</label>
+<input id="imageFile" type="file" accept="image/*" />
+
+
+    <label for="caption">Caption (optional)</label>
+    <textarea id="caption" placeholder="Write a funny caption..."></textarea>
+
+    <div style="display:flex;gap:8px;margin-top:10px">
+      <button id="postBtn" class="btn primary">Post Meme</button>
+      <button id="generateBtn" class="btn">Generate Meme</button>
+    </div>
+
+    
+
+    <hr style="margin:12px 0">
+
+    <h4>Board controls</h4>
+    <div class="filter-row">
+      <label for="filter">Filter</label>
+      <select id="filter">
+        <option value="all">All</option>
+        <option value="funny">Funny</option>
+        <option value="school">School</option>
+        <option value="animals">Animals</option>
+        <option value="sports">Sports</option>
+        <option value="wholesome">Wholesome</option>
+        <option value="political">Political</option>
+      </select>
+    </div>
+    <div style="margin-top:8px">
+      <button id="clearBtn" class="btn">Clear Board</button>
+      <button id="resetLikes" class="btn">Reset Likes</button>
+    </div>
+    
+  </aside>
+
+  
+  <section>
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h3 style="margin:0">Meme Board</h3>
+        <div class="muted" id="countText">0 memes</div>
+      </div>
+
+      <div id="board" class="board" style="margin-top:10px"></div>
+      <div id="emptyMsg" class="empty" style="display:none">No memes yet — post or generate one.</div>
+    </div>
+  </section>
+</div>
+
+<script src="meme2.js"></script>
+
+</body>
+</html>

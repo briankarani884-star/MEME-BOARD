@@ -1,0 +1,23 @@
+body { font-family: Arial, Helvetica, sans-serif; margin: 0; padding: 18px; background:#f4f6f8; color:#111; }
+    header { text-align:center; margin-bottom:16px; }
+    header h1 { margin:0; }
+    .app { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:320px 1fr; gap:14px; align-items:start; }
+    .card { background:white; border-radius:10px; padding:12px; box-shadow:0 2px 8px rgba(0,0,0,0.06); }
+    label{display:block;margin-top:8px;color:#555;font-size:13px}
+    input[type="text"], select, textarea { width:100%; padding:8px;margin-top:6px;border:1px solid #ddd;border-radius:8px; font-size:14px; }
+    textarea{resize:vertical; min-height:60px}
+    .btn{display:inline-block;padding:8px 10px;border-radius:8px;border:1px solid #ddd;background:#fff;cursor:pointer}
+    .btn.primary{background:#2b6ef6;color:#fff;border:none}
+    .btn.ghost{background:transparent}
+    .small{font-size:12px;color:#666;margin-top:8px}
+    .board { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:12px; margin-top:12px; }
+    .meme { display:flex; flex-direction:column; gap:8px; }
+    .meme img{ width:100%; border-radius:8px; display:block; object-fit:cover; max-height:320px }
+    .meta { display:flex; justify-content:space-between; align-items:center; font-size:13px; color:#666 }
+    .actions { display:flex; gap:8px; flex-wrap:wrap; }
+    .like { background:#ff6b6b;color:white;border:none;padding:6px 8px;border-radius:8px; cursor:pointer }
+    .share { border:1px solid #ddd;background:#fff;padding:6px 8px;border-radius:8px;cursor:pointer }
+    .filter-row{display:flex;gap:8px;align-items:center;justify-content:space-between}
+    .muted{color:#888;font-size:13px}
+    .empty{color:#666;padding:18px;text-align:center;border:1px dashed #ddd;border-radius:8px}
+    @media (max-width:880px){ .app{grid-template-columns:1fr} }
